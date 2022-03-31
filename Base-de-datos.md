@@ -4,7 +4,7 @@
 ## # ![Diagrama Conceptual](https://github.com/pgCatamarca2021fs/aula2-grupod-team-2d/blob/main/Base%20de%20Datos/Mapa%20conceptual%20de%20la%20Base%20de%20datos.png)
 
 ## Diagrama físico
-## ![Diagrama Físico](https://github.com/pgCatamarca2021fs/aula2-grupod-team-2d/blob/main/Base%20de%20Datos/Diagrama%20base%20de%20datos%20CataExchange.png)
+## ![Diagrama Físico](https://github.com/pgCatamarca2021fs/aula2-grupod-team2d/blob/main/Base%20de%20Datos/Diagrama%20base%20de%20datos%20CataExchange.png)
 
 ### Script
 ### [Script](https://github.com/pgCatamarca2021fs/aula2-grupod-team-2d/blob/main/Base%20de%20Datos/criptaExchange.sql)
