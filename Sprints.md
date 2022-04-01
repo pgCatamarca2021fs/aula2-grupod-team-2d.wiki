@@ -36,6 +36,25 @@ Migramos el proyecto a Angular, definimos el index (página de inicio), en esta 
 ### Sprint Retrospective  
 Logramos cumplir con los requerimientos de este sprint con el tiempo justo, porque antes tuvimos que pasar por una reorganización de grupos debido a las bajas que hubo en cada uno de estos. Si bien tuvimos complicaciones por lo antes mencionado supimos acomodarnos y sacar adelante el sprint.
 
+## Sprint 2
+### Fechas
+### Inicio: 20 enero - Fin: 20 febrero
+
+### Requerimientos
+Requerimientos Incremento al producto, definición del backend
+
+* Registro de usuario
+* Login de usuario
+* Tablero de control o Dashboard con módulos planteados
+* Los formularios deberán tener estilos semánticos que provee Bootstrap y validaciones en TypeScript. Ejemplo: campos requeridos, formato de datos (mail, longitud cadena, numérico). Emplear los input type adecuados en cada campo. NOTA: la entrega se realiza en el repo grupal en la rama main.
+
+### Sprint review
+En este sprint terminamos de diseñar el Dashboard con los módulos ya planteados, le sumamos las validaciones con métodos predeterminados de angular con Typescript a los formularios de registro e inicio de sesión.
+Relacionado a la base de datos logramos definir el diagrama conceptual.
+
+### Sprint Retrospective
+Nos encontramos con una mejor organización, si bien cumplimos con los requerimientos, tuvimos complicaciones referidas con la base de datos, por eso tomamos la decisión de seguir editando el modelo conceptual porque no nos convencía la forma en que lo diseñamos.
+
 
 
 
