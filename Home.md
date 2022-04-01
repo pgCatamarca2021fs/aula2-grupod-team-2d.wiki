@@ -1,1 +1,8 @@
-Welcome to the aula2-grupod-team-2d wiki!
+**CATA EXCHANGE**
+
+## Integrantes:
+
+* Cerutti Gabriela Macarena 
+* Fernández Aldo Ramón
+* Ibañez Omar Alejandro
+* Nieva Claudio Gabriel 
