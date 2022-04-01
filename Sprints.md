@@ -16,3 +16,30 @@ Declaramos las historias de usuario de acuerdo a los requerimientos generales, l
 
 ### Sprint Retrospective 
 Pudimos cumplir con los requerimientos planteados en este sprint, pero con una mala organización debido a que muchos integrantes que conformaban el grupo en ese entonces no participaban de manera activa y se dieron de baja del proyecto.
+
+## Sprint 1
+
+### Fechas
+### Inicio: 10 enero - Fin: 19 enero
+
+### Requerimientos
+Maquetado de frontend con los módulos para las secciones
+
+* Página de inicio
+* Registro de usuario
+* Login de usuario
+* Tablero de control o Dashboard
+
+### Sprint review
+Migramos el proyecto a Angular, definimos el index (página de inicio), en esta etapa ya estaban los formularios de registro e inicio de sesión pero sin validaciones correspondientes. En cuanto al Dashboard estaba maquetado pero no de manera definitiva.
+
+### Sprint Retrospective  
+Logramos cumplir con los requerimientos de este sprint con el tiempo justo, porque antes tuvimos que pasar por una reorganización de grupos debido a las bajas que hubo en cada uno de estos. Si bien tuvimos complicaciones por lo antes mencionado supimos acomodarnos y sacar adelante el sprint.
+
+
+
+
+
+
+
+
